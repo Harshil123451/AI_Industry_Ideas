@@ -15,8 +15,6 @@
 
 Whether you're an entrepreneur, student, or just curious — pick an industry, describe your interest, and let AI do the brainstorming for you. No internet required. No API keys. 100% local.
 
-
-
 ---
 
 ## ✨ Features
